@@ -1,0 +1,11 @@
+{
+  "name": "com.prc.unity",
+  "version": "0.1.0",
+  "displayName": "PRC for Unity",
+  "description": "Parametric Robot Control in Unity: connect to a PRC Server, set up robots from the server's presets, plan tasks and play back the simulation. Uses the unmodified PRC.Core and PRC.GRPC assemblies, which requires Unity's CoreCLR scripting runtime and the .NET API compatibility level.",
+  "unity": "7000.0",
+  "keywords": ["robotics", "prc", "kuka", "simulation"],
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0"
+  }
+}

@@ -8,7 +8,7 @@ The communication is based on *.proto files, which can be translated into variou
 #### Please refer to our (beta) [documentation](https://docs.robotsinarchitecture.org/) for more details.
 
 Currently, you can find code samples to integrate Parametric Robot Control into the following platforms/programming languages
-- Unity (Game engine, using C#)
+- Unity (Game engine, using C#), and in `Unity7` two projects for Unity 7 with its CoreCLR runtime (alpha)
 - Blender (3D modeling, using Python) and Blender Geometry Nodes (a node-based add-on with bundled dependencies)
 - Autodesk Fusion 360 (CAD/CAM, using Python)
 - Javascript (does not require node.js)

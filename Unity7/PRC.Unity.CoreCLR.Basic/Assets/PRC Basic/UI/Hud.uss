@@ -1,0 +1,230 @@
+.hud {
+    flex-grow: 1;
+    color: rgb(226, 232, 240);
+    font-size: 14px;
+}
+
+.panel {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    width: 340px;
+    padding: 18px 20px;
+    background-color: rgba(10, 14, 20, 0.84);
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: rgba(120, 200, 255, 0.16);
+}
+
+.row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.title {
+    font-size: 28px;
+    -unity-font-style: bold;
+    margin: 0 2px 0 0;
+    padding: 0;
+}
+
+.title-gap {
+    width: 10px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: rgb(150, 165, 185);
+    margin: 4px 0 12px 0;
+    padding: 0;
+}
+
+.section {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: rgb(125, 140, 160);
+    margin: 14px 0 6px 0;
+    padding: 0;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    margin-right: 8px;
+    flex-shrink: 0;
+    background-color: rgb(250, 190, 60);
+}
+
+.dot.ok {
+    background-color: rgb(60, 230, 140);
+}
+
+.dot.error {
+    background-color: rgb(255, 80, 70);
+}
+
+.status {
+    padding: 0;
+    margin: 0;
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.stat {
+    justify-content: space-between;
+    margin-bottom: 3px;
+}
+
+.stat-label {
+    color: rgb(160, 174, 192);
+    font-size: 13px;
+    padding: 0;
+    margin: 0;
+}
+
+.stat-value {
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    padding: 0;
+    margin: 0;
+}
+
+.stat-value.bad {
+    color: rgb(255, 110, 100);
+}
+
+.legend {
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
+
+.swatch {
+    width: 14px;
+    height: 4px;
+    border-radius: 2px;
+    margin: 0 5px 0 0;
+}
+
+.legend-text {
+    font-size: 12px;
+    color: rgb(160, 174, 192);
+    padding: 0;
+    margin: 0 14px 0 0;
+}
+
+.unity-base-field {
+    margin: 0;
+}
+
+.panel .unity-base-field .unity-base-popup-field__input,
+.panel .unity-button {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.14);
+    border-radius: 6px;
+    color: rgb(226, 232, 240);
+}
+
+.panel .unity-button:hover,
+.panel .unity-base-field .unity-base-popup-field__input:hover {
+    background-color: rgba(64, 224, 255, 0.18);
+    border-color: rgba(64, 224, 255, 0.6);
+}
+
+.play {
+    width: 72px;
+    margin: 0 10px 0 0;
+    padding: 7px 4px;
+    font-size: 14px;
+    -unity-font-style: bold;
+    background-color: rgba(64, 224, 255, 0.22);
+    border-color: rgb(64, 224, 255);
+}
+
+.slider {
+    flex-grow: 1;
+    margin: 0;
+}
+
+.panel .slider .unity-base-slider__tracker {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-width: 0;
+}
+
+.panel .slider .unity-base-slider__dragger {
+    background-color: rgb(64, 224, 255);
+    border-width: 0;
+    border-radius: 3px;
+}
+
+/* The robot list. Unity makes it as wide as the dropdown; min-width lets it grow past that so
+   the robots' full names fit. Longer ones would end in an ellipsis. */
+.unity-base-dropdown .unity-base-dropdown__container-outer {
+    min-width: 360px;
+}
+
+.unity-base-dropdown .unity-base-dropdown__container-inner {
+    background-color: rgb(16, 21, 29);
+    border-width: 1px;
+    border-color: rgba(120, 200, 255, 0.3);
+    border-radius: 6px;
+}
+
+.unity-base-dropdown .unity-base-dropdown__item:hover {
+    background-color: rgba(64, 224, 255, 0.18);
+}
+
+.unity-base-dropdown .unity-base-dropdown__label {
+    color: rgb(226, 232, 240);
+    font-size: 13px;
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.unity-base-dropdown .unity-base-dropdown__checkmark {
+    -unity-background-image-tint-color: rgb(64, 224, 255);
+}
+
+.unity-base-dropdown .unity-scroller--horizontal {
+    display: none;
+}
+
+.unity-base-dropdown .unity-scroll-view__content-container {
+    width: 100%;
+}
+
+.unity-base-dropdown .unity-base-dropdown__item-content {
+    flex-shrink: 1;
+    overflow: hidden;
+}
+
+.unity-base-dropdown .unity-scroller--vertical {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+.unity-base-dropdown .unity-scroller--vertical .unity-scroller__low-button,
+.unity-base-dropdown .unity-scroller--vertical .unity-scroller__high-button {
+    display: none;
+}
+
+.unity-base-dropdown .unity-scroller--vertical .unity-scroller__slider .unity-base-slider__tracker {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-width: 0;
+}
+
+.unity-base-dropdown .unity-scroller--vertical .unity-scroller__slider .unity-base-slider__dragger {
+    background-color: rgba(255, 255, 255, 0.22);
+    border-width: 0;
+    border-radius: 3px;
+}
+
+.hint {
+    margin: 14px 0 0 0;
+    padding: 0;
+    font-size: 12px;
+    color: rgb(125, 140, 160);
+    white-space: normal;
+}

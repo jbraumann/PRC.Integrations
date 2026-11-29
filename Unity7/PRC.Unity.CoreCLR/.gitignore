@@ -1,0 +1,30 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+# Project files Unity generates in the project root (not Tools/PrcRestore/PrcRestore.csproj)
+/*.csproj
+/*.sln
+/*.slnx
+*.user
+.vs/
+.vsconfig
+
+# Restore project output (Tools/Restore-PrcLibraries.ps1)
+/Tools/PrcRestore/bin/
+/Tools/PrcRestore/obj/
+
+# Output of the unattended capture run
+/Captures/
+capture.log
+
+# Files Unity needs that a parent .gitignore (Visual Studio's template) may exclude
+!*.meta
+!*.tss
+!/Packages/*
+!/ProjectSettings/Packages/*

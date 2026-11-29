@@ -1,0 +1,288 @@
+.hud-root {
+    flex-grow: 1;
+    color: rgb(226, 232, 240);
+    font-size: 14px;
+}
+
+.panel {
+    position: absolute;
+    top: 24px;
+    padding: 18px 20px;
+    background-color: rgba(10, 14, 20, 0.84);
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: rgba(120, 200, 255, 0.16);
+}
+
+.panel-left {
+    left: 24px;
+    width: 348px;
+}
+
+.panel-right {
+    right: 24px;
+    bottom: 24px;
+    width: 460px;
+}
+
+.row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.title-row {
+    align-items: flex-end;
+    overflow: visible;
+}
+
+.title-letter {
+    font-size: 29px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    margin: 0 2px 0 0;
+    padding: 0;
+    overflow: visible;
+}
+
+.title-gap {
+    width: 11px;
+}
+
+.title-rule {
+    height: 2px;
+    margin: 5px 0 7px 0;
+    border-radius: 1px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: rgb(150, 165, 185);
+    margin: 0 0 12px 0;
+    padding: 0;
+}
+
+.section {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: rgb(125, 140, 160);
+    margin: 14px 0 6px 0;
+    padding: 0;
+}
+
+.status-row {
+    margin-bottom: 2px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    margin-right: 8px;
+    background-color: rgb(250, 190, 60);
+}
+
+.status-dot.ok {
+    background-color: rgb(60, 230, 140);
+}
+
+.status-dot.bad {
+    background-color: rgb(255, 80, 70);
+}
+
+.status-text {
+    padding: 0;
+    margin: 0;
+}
+
+.message {
+    color: rgb(255, 150, 130);
+    white-space: normal;
+    padding: 0;
+    margin: 6px 0 0 0;
+    font-size: 13px;
+}
+
+.button-grid {
+    flex-wrap: wrap;
+}
+
+.unity-button {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.14);
+    border-radius: 6px;
+    color: rgb(226, 232, 240);
+    margin: 0 6px 6px 0;
+    padding: 5px 10px;
+}
+
+.unity-button:hover {
+    background-color: rgba(64, 224, 255, 0.18);
+    border-color: rgba(64, 224, 255, 0.6);
+}
+
+.unity-button:active {
+    background-color: rgba(64, 224, 255, 0.35);
+}
+
+.unity-button:disabled {
+    opacity: 0.35;
+}
+
+.chip {
+    font-size: 12px;
+}
+
+.chip.selected {
+    background-color: rgba(64, 224, 255, 0.24);
+    border-color: rgb(64, 224, 255);
+    color: rgb(255, 255, 255);
+}
+
+.stat {
+    justify-content: space-between;
+    margin-bottom: 3px;
+}
+
+.stat-label {
+    color: rgb(160, 174, 192);
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+}
+
+.stat-value {
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    padding: 0;
+    margin: 0;
+}
+
+.legend {
+    margin-top: 8px;
+}
+
+.legend-entry {
+    margin-right: 14px;
+}
+
+.swatch {
+    width: 10px;
+    height: 14px;
+    border-radius: 2px;
+    margin-right: 5px;
+}
+
+.legend-text {
+    font-size: 12px;
+    color: rgb(160, 174, 192);
+    padding: 0;
+    margin: 0;
+}
+
+.speed-row {
+    margin-bottom: 8px;
+}
+
+.speed-row .stat-label {
+    flex-shrink: 0;
+    width: 130px;
+}
+
+.speed-slider {
+    flex-grow: 1;
+    margin: 0;
+}
+
+.actions {
+    justify-content: space-between;
+}
+
+.action {
+    flex-grow: 1;
+    font-size: 14px;
+    -unity-font-style: bold;
+    padding: 9px 4px;
+    margin: 0 6px 0 0;
+}
+
+.action.primary {
+    background-color: rgba(64, 224, 255, 0.22);
+    border-color: rgb(64, 224, 255);
+}
+
+.action.danger.armed {
+    background-color: rgba(255, 120, 40, 0.4);
+    border-color: rgb(255, 150, 60);
+    color: rgb(255, 255, 255);
+}
+
+.progress-track {
+    height: 4px;
+    margin-top: 12px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.progress-fill {
+    height: 4px;
+    width: 0;
+    border-radius: 2px;
+    background-color: rgb(64, 224, 255);
+}
+
+.hint {
+    margin: 12px 0 0 0;
+    padding: 0;
+    font-size: 12px;
+    color: rgb(125, 140, 160);
+    white-space: normal;
+}
+
+.code-header {
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.code-header .chip {
+    margin: 0 0 0 6px;
+}
+
+.panel-right.collapsed {
+    bottom: auto;
+}
+
+.code-title {
+    flex-shrink: 1;
+    font-size: 15px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    padding: 0;
+    margin: 0;
+}
+
+.code-info {
+    font-size: 12px;
+    color: rgb(125, 140, 160);
+    padding: 0;
+    margin: 4px 0 10px 0;
+    white-space: normal;
+    flex-shrink: 0;
+}
+
+.code-scroll {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    background-color: rgba(0, 0, 0, 0.35);
+    border-radius: 6px;
+    padding: 8px 10px;
+}
+
+.code {
+    font-size: 12px;
+    color: rgb(170, 220, 190);
+    white-space: pre;
+    padding: 0;
+    margin: 0;
+}

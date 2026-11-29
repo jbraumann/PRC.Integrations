@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Restores the unmodified PRC libraries and their dependencies from nuget.org.
+    Not part of the Unity project: Tools/Restore-PrcLibraries.ps1 builds it and copies the
+    resolved assemblies into Packages/com.prc.unity/Plugins. Change the version here only.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PrcVersion>1.799.0</PrcVersion>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <GenerateDependencyFile>true</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="PRC.GRPC" Version="$(PrcVersion)" />
+  </ItemGroup>
+</Project>
