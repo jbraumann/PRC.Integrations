@@ -21,6 +21,8 @@ The Protos folder holds the current `prc.proto`, the optional `prc_library.proto
 
 ##### The PRC_LLM_Integration_Guide.md file is automatically generated and serves as a starting point for the LLM-guided integration of PRC into custom software. It outlines most functions and how they are used, providing context to the LLM. #####
 
+The Skills folder holds a skill for AI agents that work in Grasshopper (Raven, or agents with the Rhino MCP server): how to build, simulate and check PRC definitions.
+
 These integrations provide a starting point for developers but do not constitute a full plugin, accessible to end-users, as we provide in Grasshopper. For any questions, please use the ["Discussions"](https://github.com/jbraumann/PRC.Integrations/discussions) tab above.
 
 # Caution!
